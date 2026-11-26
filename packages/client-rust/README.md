@@ -125,4 +125,4 @@ chmod +x /data/open-xiaoai/client
 
 你也可以 Fork 本项目，在此基础上将 MiGPT 和小智 AI 等业务逻辑完全放在 Client 端运行，这样就不需要额外的服务器或 NAS 设备来部署运行了。
 
-<!-- build trigger 2026-11-27 -->
+<!-- build trigger 2026-11-27 --> x
